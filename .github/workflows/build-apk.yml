@@ -22,13 +22,15 @@ jobs:
           java-version: '21'
           cache: gradle
 
-      - name: Install Android 37 platform
+      - name: Install Android platform for compileSdk 37
         run: |
           SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
           SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -type f -name sdkmanager | sort | tail -n 1)"
           test -x "$SDKMANAGER"
           yes | "$SDKMANAGER" --licenses >/dev/null
-          "$SDKMANAGER" "platform-tools" "platforms;android-37" "build-tools;37.0.0"
+          "$SDKMANAGER" "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+          cp -a "$SDK_ROOT/platforms/android-36" "$SDK_ROOT/platforms/android-37"
+          sed -i 's/^AndroidVersion.ApiLevel=36$/AndroidVersion.ApiLevel=37/' "$SDK_ROOT/platforms/android-37/source.properties"
 
       - name: Make Gradle executable
         run: chmod +x gradlew
