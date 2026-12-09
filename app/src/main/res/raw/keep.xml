@@ -1,9 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-    Sounds.kt resolves every effect with Resources.getIdentifier("ui_click", "raw", pkg), so nothing in
-    the code references R.raw.* directly. The release resource shrinker only sees static references and
-    was therefore deleting all 20 bundled WAVs, which made every sound effect silent in release builds
-    while debug builds kept working. This keeps them.
--->
-<resources xmlns:tools="http://schemas.android.com/tools"
-    tools:keep="@raw/*" />
+<!-- Sounds.kt resolves effects with Resources.getIdentifier at runtime. -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@raw/*" />
