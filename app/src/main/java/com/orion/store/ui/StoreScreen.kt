@@ -347,7 +347,7 @@ fun AppRow(vm: MainViewModel, app: AppItem, index: Int = 0, count: Int = 1, modi
     val status = statusTextOf(app, cs, s, card)
     val src = remember { MutableInteractionSource() }
     val shapes = ListItemDefaults.segmentedShapes(index, count)
-    val about = if (!compact && s.showAppAbout) remember(app.description) { app.description.replace(SPACES, " ").trim() } else ""
+    val about = if (!compact && s.showAppAbout) remember(app.id, app.description) { app.localizedDescription().replace(SPACES, " ").trim() } else ""
     // Swipe left to favorite (or unfavorite); the row springs back once the heart has filled.
     SwipeRow(shapes.shape, modifier.padding(horizontal = inset).focusRing(src, shapes.shape), left = SwipeAction(if (fav) Sym.HeartBroken else Sym.Favorite, if (fav) stringResource(R.string.store_remove_from_favorites) else stringResource(R.string.store_add_to_favorites),
         cs.tertiaryContainer, cs.onTertiaryContainer, removes = false) { vm.toggleFavorite(app.id) }) {

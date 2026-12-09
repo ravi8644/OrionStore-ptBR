@@ -295,7 +295,7 @@ private fun AiAppCard(vm: MainViewModel, app: AppItem, i: Int, n: Int) {
         Column(Modifier.padding(horizontal = 12.dp).weight(1f)) {
             Text(app.name, style = MaterialTheme.typography.titleMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text(if (app.platform == Platform.ANDROID) app.category else "${app.category} · ${app.platform}", style = MaterialTheme.typography.labelMedium, color = cs.primary, maxLines = 1)
-            if (app.description.isNotBlank()) Text(app.description, style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            if (app.localizedDescription().isNotBlank()) Text(app.localizedDescription(), style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant, maxLines = 2, overflow = TextOverflow.Ellipsis)
         }
         AiAction(vm, app)
     }

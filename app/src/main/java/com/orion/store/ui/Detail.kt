@@ -514,9 +514,9 @@ fun DetailScreen(vm: MainViewModel, base: AppItem) {
             item("about") { Column(Modifier.reveal(2)) {
                 var open by rememberSaveable(app.id) { mutableStateOf(false) }
                 SectionTitle(stringResource(R.string.detail_about_this_app), Modifier.padding(top = 20.dp))
-                Text(app.description, Modifier.fillMaxWidth().padding(horizontal = 20.dp).clickable { open = !open },
+                Text(app.localizedDescription(), Modifier.fillMaxWidth().padding(horizontal = 20.dp).clickable { open = !open },
                     style = MaterialTheme.typography.bodyLarge, color = cs.onSurfaceVariant, maxLines = if (open) Int.MAX_VALUE else 4, overflow = if (open) TextOverflow.Clip else TextOverflow.Ellipsis)
-                if (app.description.length > 180) TextButton({ open = !open }, Modifier.padding(start = 8.dp)) { Text(if (open) stringResource(R.string.detail_show_less) else stringResource(R.string.detail_read_more)) }
+                if (app.localizedDescription().length > 180) TextButton({ open = !open }, Modifier.padding(start = 8.dp)) { Text(if (open) stringResource(R.string.detail_show_less) else stringResource(R.string.detail_read_more)) }
             } }
             if (!app.shizukuUsage.isNullOrBlank()) item("shizuku") { Column(Modifier.reveal(3)) {
                 var open by rememberSaveable(app.id) { mutableStateOf(false) }

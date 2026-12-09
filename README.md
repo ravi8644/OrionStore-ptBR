@@ -1,10 +1,10 @@
 # Orion Store — tradução brasileira
 
-Esta é uma versão do Orion Store traduzida para **português brasileiro (pt-BR)** por **Ravi8644**.
+Esta é uma versão do Orion Store traduzida para **português brasileiro (pt-BR)** por **Ravi8644**. As descrições dos aplicativos do catálogo também estão disponíveis em português.
 
 ## Baixar o APK
 
-O APK está disponível na página de [releases](https://github.com/ravi8644/OrionStore-ptBR/releases). Baixe a versão mais recente pelo arquivo [OrionStore-ptBR-v3.5.6-sounds.apk](https://github.com/ravi8644/OrionStore-ptBR/releases/latest/download/OrionStore-ptBR-v3.5.6-sounds.apk).
+O APK está disponível na página de [releases](https://github.com/ravi8644/OrionStore-ptBR/releases). Baixe a versão mais recente pelo arquivo [OrionStore-ptBR-v3.5.7.apk](https://github.com/ravi8644/OrionStore-ptBR/releases/latest/download/OrionStore-ptBR-v3.5.7.apk).
 
 ## Sobre a tradução
 
