@@ -12,7 +12,7 @@ A versão `3.5.6-ptBR` traduz as telas, configurações, mensagens, busca, desta
 
 O pacote Android continua sendo `com.orion.store` e o `versionCode` foi aumentado para esta versão. O Android permite atualização somente quando a nova versão usa a mesma chave criptográfica da instalação existente.
 
-O APK traduzido release publicado anteriormente foi assinado por uma chave temporária do GitHub Actions, que não está disponível para reutilização. Por isso, essa nova versão pode exigir uma desinstalação única. As próximas releases desta linha usarão a chave estável criada para este repositório e poderão ser instaladas por cima.
+O APK traduzido release publicado anteriormente foi assinado por uma chave temporária do GitHub Actions, que não está disponível para reutilização. Por isso, essa nova versão pode exigir uma desinstalação única. Novas releases só poderão ser instaladas por cima se forem assinadas com a mesma chave estável usada nesta versão.
 
 ## Alterações desta tradução
 
