@@ -1,31 +1,20 @@
 # Orion Store — tradução brasileira
 
-Esta é uma versão traduzida para **português brasileiro (pt-BR)** do Orion Store.
+Esta é uma versão do Orion Store traduzida para **português brasileiro (pt-BR)** por **Ravi8644**.
 
 ## Baixar o APK
 
-O APK está disponível na página de [releases](https://github.com/ravi8644/OrionStore-ptBR/releases). O download recomendado é o [OrionStore-ptBR-v3.5.6-sounds.apk](https://github.com/ravi8644/OrionStore-ptBR/releases/latest/download/OrionStore-ptBR-v3.5.6-sounds.apk).
+O APK está disponível na página de [releases](https://github.com/ravi8644/OrionStore-ptBR/releases). Baixe a versão mais recente pelo arquivo [OrionStore-ptBR-v3.5.6-sounds.apk](https://github.com/ravi8644/OrionStore-ptBR/releases/latest/download/OrionStore-ptBR-v3.5.6-sounds.apk).
 
-A versão `3.5.6-ptBR` traduz as telas, configurações, mensagens, busca, destaques, player de música, botões e demais textos do aplicativo. Os efeitos sonoros originais também foram restaurados no APK release.
+## Sobre a tradução
 
-## Atualização
+A tradução inclui as telas, configurações, mensagens, busca, destaques, player de música, botões e demais textos do aplicativo.
 
-O pacote Android continua sendo `com.orion.store` e o `versionCode` foi aumentado para esta versão. O Android permite atualização somente quando a nova versão usa a mesma chave criptográfica da instalação existente.
-
-O APK traduzido release publicado anteriormente foi assinado por uma chave temporária do GitHub Actions, que não está disponível para reutilização. Por isso, essa nova versão pode exigir uma desinstalação única. Novas releases só poderão ser instaladas por cima se forem assinadas com a mesma chave estável usada nesta versão.
-
-## Alterações desta tradução
-
-- Tradução das strings Android para português brasileiro.
-- Tradução dos textos que estavam diretamente no código Kotlin.
-- Inclusão do idioma `pt-BR` na configuração de idiomas.
-- Restauração dos 20 efeitos sonoros originais: cliques, navegação, atualização, download, instalação e ações do usuário.
-- Compilação em modo release com minificação e redução de recursos.
-- Preservação do pacote e das funcionalidades originais.
+O pacote Android permanece como `com.orion.store`, preservando as funções e a estrutura original do aplicativo.
 
 ## Código-fonte
 
-O código-fonte desta tradução está neste [repositório público](https://github.com/ravi8644/OrionStore-ptBR). O projeto original é desenvolvido por [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store). Esta tradução é uma distribuição comunitária independente.
+O código-fonte desta tradução está neste [repositório público](https://github.com/ravi8644/OrionStore-ptBR). O projeto original é desenvolvido por [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store).
 
 ## Compilação
 
